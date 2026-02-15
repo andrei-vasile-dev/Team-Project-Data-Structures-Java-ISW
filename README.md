@@ -61,7 +61,7 @@ The project follows the **Waterfall development model** and uses a simplified **
 ## 🧩 How to Run
 1.  **Clone the repo:**
     ```bash
-    git clone https://github.com/andrei-vasile-dev/Custom-Data-Structures-Java-GUI.git
+    git clone https://github.com/andrei-vasile-dev/Team-Project-Data-Structures-Java-ISW.git
     ```
 2.  Open the project in **NetBeans IDE** (or any Java IDE).
 3.  Ensure you have **JDK 21** or newer configured.
